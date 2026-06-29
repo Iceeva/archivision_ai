@@ -1,4 +1,4 @@
-// Export Service — Génère différents formats d'export
+// Export Service - Génère différents formats d'export
 
 interface ExportData {
   project: any;
@@ -101,7 +101,7 @@ export function exportDXF(plan: any): string {
 // ─── Export OBJ (3D) ─────────────────────────────────────
 export function exportOBJ(plan: any): string {
   const rooms = plan.rooms || [];
-  let obj = `# ArchiVision AI — Export 3D OBJ\n# ${plan.name}\n\n`;
+  let obj = `# ArchiVision AI - Export 3D OBJ\n# ${plan.name}\n\n`;
   let vertexOffset = 1;
 
   rooms.forEach((room: any) => {

@@ -131,7 +131,7 @@ function normalizePlan(plan: any, index: number): GeneratedPlan {
 
   return {
     id: plan.id || `plan_${letters[index] || index}`,
-    name: plan.name || `Plan ${(letters[index] || index).toUpperCase()} — ${styleNames[index] || 'Style'}`,
+    name: plan.name || `Plan ${(letters[index] || index).toUpperCase()} - ${styleNames[index] || 'Style'}`,
     description: plan.description || `Plan architectural ${styleNames[index] || ''}`,
     rooms,
     walls: plan.walls?.length ? plan.walls : generateWalls(rooms),
@@ -255,7 +255,7 @@ Exemple de format attendu:
 [
   {
     "id": "plan_a",
-    "name": "Plan A — Moderne Ouvert",
+    "name": "Plan A - Moderne Ouvert",
     "description": "Espace ouvert lumineux",
     "rooms": [
       {"id":"a_living","name":"Salon","type":"living","width":6,"length":5,"x":0,"y":0,"floor":0,"area":30},
@@ -285,10 +285,10 @@ export function generateProceduralPlans(terrain: TerrainInfo, house: HouseInfo):
   const livingRooms = house.livingRooms || 1;
 
   const styles = [
-    { id: 'plan_a', name: 'Plan A — Moderne Ouvert', style: 'moderne minimaliste' },
-    { id: 'plan_b', name: 'Plan B — Classique Fonctionnel', style: 'classique fonctionnel' },
-    { id: 'plan_c', name: 'Plan C — Luxe Spacieux', style: 'luxe contemporain' },
-    { id: 'plan_d', name: 'Plan D — Compact Optimisé', style: 'compact optimisé' },
+    { id: 'plan_a', name: 'Plan A - Moderne Ouvert', style: 'moderne minimaliste' },
+    { id: 'plan_b', name: 'Plan B - Classique Fonctionnel', style: 'classique fonctionnel' },
+    { id: 'plan_c', name: 'Plan C - Luxe Spacieux', style: 'luxe contemporain' },
+    { id: 'plan_d', name: 'Plan D - Compact Optimisé', style: 'compact optimisé' },
   ];
 
   const maxW = W * 0.8;
@@ -357,7 +357,7 @@ export function generateProceduralPlans(terrain: TerrainInfo, house: HouseInfo):
     return {
       id: s.id,
       name: s.name,
-      description: `Conception ${s.style} — ${bedrooms} chambres, ${bathrooms} SdB, ${floors} étage(s)`,
+      description: `Conception ${s.style} - ${bedrooms} chambres, ${bathrooms} SdB, ${floors} étage(s)`,
       rooms,
       walls: generateWalls(rooms),
       doors: rooms.map(r => ({ x: r.x + r.width / 2, y: r.y, width: r.type === 'garage' ? 2.4 : 0.9, rotation: 0 })),

@@ -10,7 +10,7 @@ export default function TerrainStep() {
   return (
     <div className="space-y-6">
       <p className="text-sm text-dark-200 mb-4">
-        Définissez les dimensions de votre terrain. Seule une dimension minimale est requise — le reste est facultatif.
+        Définissez les dimensions de votre terrain. Seule une dimension minimale est requise - le reste est facultatif.
       </p>
 
       {/* Dimensions */}

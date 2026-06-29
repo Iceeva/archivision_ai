@@ -101,7 +101,7 @@ L'admin peut configurer les providers IA **sans redémarrer** le serveur :
 ## 🌱 Données de démonstration
 
 Le seed inclut :
-- **Villa Luxia — Triplex Prestige Cotonou** : Triplex 6 chambres, 875m², 3 étages, piscine, rooftop lounge, jardin paysager, garage double. Budget estimé 875 000 €.
+- **Villa Luxia - Triplex Prestige Cotonou** : Triplex 6 chambres, 875m², 3 étages, piscine, rooftop lounge, jardin paysager, garage double. Budget estimé 875 000 €.
 - 4 plans architecturaux générés (Plan A à D)
 - Historique de conversation IA
 - Estimations matériaux et budget détaillés

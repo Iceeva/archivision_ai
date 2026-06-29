@@ -106,7 +106,7 @@ async function main() {
   const luxuryPlans = [
     {
       id: 'triplex_plan_a',
-      name: 'Plan A — Triplex Prestige Contemporain',
+      name: 'Plan A - Triplex Prestige Contemporain',
       description: 'Architecture contemporaine avec grandes baies vitrées, intégration paysagère et finitions haut de gamme',
       style: 'contemporain luxe',
       rooms: [
@@ -154,9 +154,9 @@ async function main() {
   // Compléter avec les plans procéduraux pour avoir 4 options
   const finalPlans = [
     luxuryPlans[0],
-    { ...triplexPlans[1], id: 'triplex_plan_b', name: 'Plan B — Triplex Haussmannien Rénové' },
-    { ...triplexPlans[2], id: 'triplex_plan_c', name: 'Plan C — Triplex Méditerranéen' },
-    { ...triplexPlans[3], id: 'triplex_plan_d', name: 'Plan D — Triplex Compact High-Tech' },
+    { ...triplexPlans[1], id: 'triplex_plan_b', name: 'Plan B - Triplex Haussmannien Rénové' },
+    { ...triplexPlans[2], id: 'triplex_plan_c', name: 'Plan C - Triplex Méditerranéen' },
+    { ...triplexPlans[3], id: 'triplex_plan_d', name: 'Plan D - Triplex Compact High-Tech' },
   ];
 
   // Estimation budget luxueux
@@ -204,7 +204,7 @@ async function main() {
     },
     create: {
       id: 'seed-triplex-luxe-001',
-      name: 'Villa Luxia — Triplex Prestige Cotonou',
+      name: 'Villa Luxia - Triplex Prestige Cotonou',
       description: 'Triplex de luxe 6 chambres avec piscine, rooftop lounge et jardin paysager. Finitions prestige, domotique intégrée, garage double. Projet de référence ArchiVision AI.',
       status: 'READY',
       ownerId: architect.id,
@@ -253,7 +253,7 @@ async function main() {
         id: 'seed-msg-002',
         projectId: triplex.id,
         role: 'ASSISTANT',
-        content: 'J\'ai généré 4 propositions de plans pour votre Villa Luxia. Le Plan A — Triplex Prestige Contemporain est particulièrement adapté avec une distribution optimale sur 3 niveaux : RDC de réception avec grand salon de 63m², 1er étage résidentiel avec suite parentale, et rooftop lounge avec terrasse de 60m². La piscine à débordement de 50m² est intégrée au jardin paysager. Budget estimé : 875 000 €.',
+        content: 'J\'ai généré 4 propositions de plans pour votre Villa Luxia. Le Plan A - Triplex Prestige Contemporain est particulièrement adapté avec une distribution optimale sur 3 niveaux : RDC de réception avec grand salon de 63m², 1er étage résidentiel avec suite parentale, et rooftop lounge avec terrasse de 60m². La piscine à débordement de 50m² est intégrée au jardin paysager. Budget estimé : 875 000 €.',
         metadata: { plansCount: 4, provider: 'openrouter' } as any,
       },
       {
@@ -275,10 +275,10 @@ async function main() {
   await prisma.activity.createMany({
     skipDuplicates: true,
     data: [
-      { id: 'seed-act-001', userId: architect.id, projectId: triplex.id, action: 'PROJECT_CREATED', details: 'Villa Luxia — Triplex Prestige Cotonou' },
+      { id: 'seed-act-001', userId: architect.id, projectId: triplex.id, action: 'PROJECT_CREATED', details: 'Villa Luxia - Triplex Prestige Cotonou' },
       { id: 'seed-act-002', userId: architect.id, projectId: triplex.id, action: 'AI_PLANS_GENERATED', details: '4 plans générés via IA' },
       { id: 'seed-act-003', userId: architect.id, projectId: triplex.id, action: 'ESTIMATE_CALCULATED', details: 'Budget estimé: 875 000 EUR' },
-      { id: 'seed-act-004', userId: architect.id, projectId: triplex.id, action: 'PLAN_SELECTED', details: 'Plan A — Triplex Prestige Contemporain' },
+      { id: 'seed-act-004', userId: architect.id, projectId: triplex.id, action: 'PLAN_SELECTED', details: 'Plan A - Triplex Prestige Contemporain' },
     ],
   });
 
@@ -288,7 +288,7 @@ async function main() {
     update: {},
     create: {
       id: 'seed-villa-demo-001',
-      name: 'Villa Moderne — Calavi',
+      name: 'Villa Moderne - Calavi',
       description: 'Villa 4 chambres avec terrasse et jardin, style contemporain.',
       status: 'READY',
       ownerId: client.id,

@@ -56,8 +56,8 @@ const AI_PROVIDERS = [
 ];
 
 const PAYMENT_PROVIDERS = [
-  { id: 'stripe', name: 'Stripe', desc: 'International — Cartes bancaires', icon: '💳' },
-  { id: 'paydunya', name: 'PayDunya', desc: 'Afrique de l\'Ouest — Mobile Money', icon: '📱' },
+  { id: 'stripe', name: 'Stripe', desc: 'International - Cartes bancaires', icon: '💳' },
+  { id: 'paydunya', name: 'PayDunya', desc: 'Afrique de l\'Ouest - Mobile Money', icon: '📱' },
   { id: 'cinetpay', name: 'CinetPay', desc: 'Côte d\'Ivoire, Sénégal, Bénin', icon: '🌍' },
 ];
 
@@ -190,7 +190,7 @@ export default function APISettings() {
           {/* Modèle sélectionné */}
           {currentProvider && (
             <div className="card">
-              <h3 className="text-sm font-semibold mb-3">Modèle — {currentProvider.name}</h3>
+              <h3 className="text-sm font-semibold mb-3">Modèle - {currentProvider.name}</h3>
               <select value={settings.aiModel} onChange={e => setSettings(s => ({ ...s, aiModel: e.target.value }))}
                 className="w-full input-field text-sm">
                 {currentProvider.models.map(m => (
